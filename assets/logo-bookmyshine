@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 112" fill="none" role="img" aria-label="BookMyShine Logo">
+  <defs>
+    <linearGradient id="bmsFoamGrad" x1="18" y1="56" x2="154" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27a9ec"/>
+      <stop offset="52%" stop-color="#0d6ec4"/>
+      <stop offset="100%" stop-color="#193b7b"/>
+    </linearGradient>
+    <linearGradient id="bmsBubbleLeft" x1="58" y1="6" x2="80" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1f9ce3"/>
+      <stop offset="100%" stop-color="#0f66b8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating Foam Bubbles -->
+  <circle cx="80" cy="4" r="4" fill="#1884d1"/>
+  <circle cx="69" cy="17" r="9.5" fill="url(#bmsBubbleLeft)"/>
+  <circle cx="127" cy="12" r="2.6" fill="#17448c"/>
+  <circle cx="122" cy="24" r="3.8" fill="#184791"/>
+  <circle cx="132" cy="22" r="3.4" fill="#173e82"/>
+
+  <!-- Blue Gradient Foam Cloud -->
+  <path d="M24 62
+           C24 55 29 50 35 50
+           C33 43 38 35 46 35
+           C49 35 52 36 54 38
+           C56 30 64 25 72 27
+           C75 27 77 28 79 30
+           C82 19 94 13 105 16
+           C112 18 117 24 119 31
+           C124 29 130 31 133 36
+           C136 33 142 33 145 37
+           C148 41 147 47 143 50
+           C149 52 153 58 152 65
+           C151 70 148 73 144 74
+           L28 68
+           C25 66 24 64 24 62 Z"
+        fill="url(#bmsFoamGrad)"/>
+
+  <!-- Sparkles (Upper Left & Right + Inside Cloud) -->
+  <path d="M44 18 L45.3 21.7 L49 23 L45.3 24.3 L44 28 L42.7 24.3 L39 23 L42.7 21.7 Z" fill="#7dd3fc"/>
+  <path d="M51 12 L51.8 14.2 L54 15 L51.8 15.8 L51 18 L50.2 15.8 L48 15 L50.2 14.2 Z" fill="#bae6fd"/>
+  <path d="M93 34 L94.4 38.1 L98.5 39.5 L94.4 40.9 L93 45 L91.6 40.9 L87.5 39.5 L91.6 38.1 Z" fill="#ffffff"/>
+  <path d="M101 28 L101.9 30.6 L104.5 31.5 L101.9 32.4 L101 35 L100.1 32.4 L97.5 31.5 L100.1 30.6 Z" fill="#e0f2fe"/>
+  <path d="M158 63 L159.1 66.4 L162.5 67.5 L159.1 68.6 L158 72 L156.9 68.6 L153.5 67.5 L156.9 66.4 Z" fill="#7dd3fc"/>
+  <path d="M164 56 L164.8 58.2 L167 59 L164.8 59.8 L164 62 L163.2 59.8 L161 59 L163.2 58.2 Z" fill="#bae6fd"/>
+
+  <!-- White Sports Sedan Silhouette -->
+  <path d="M18 89
+           C16 83 17 75 21 69
+           L23 64
+           L20 62
+           L21 59
+           L27 59
+           L30 62
+           C36 51 47 45 64 45
+           C82 45 99 51 115 62
+           C133 65 147 70 155 75
+           C160 79 162 86 161 93
+           L157 98
+           L94 99
+           L80 95
+           L30 92
+           Z"
+        fill="#ffffff"
+        stroke="#0f172a"
+        stroke-width="2"
+        stroke-linejoin="round"/>
+
+  <!-- Rear Spoiler -->
+  <path d="M21 64 L22 57 L29 58 L27 64 Z" fill="#0f172a"/>
+
+  <!-- Side Windows -->
+  <path d="M32 63
+           C37 53 47 48 60 48
+           L65 65
+           C53 65 41 64 32 63 Z"
+        fill="#0f172a"/>
+
+  <!-- Front Windshield -->
+  <path d="M64 48
+           C81 48 97 53 114 64
+           L128 67
+           C111 66 91 65 70 65
+           Z"
+        fill="#0f172a"/>
+
+  <!-- Side Mirror -->
+  <path d="M56 62 C52 60 49 62 51 65 C53 67 57 67 59 65 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+
+  <!-- Door Handle & Body Accent Line -->
+  <ellipse cx="40" cy="72" rx="3.2" ry="1.6" fill="#0f172a"/>
+  <path d="M62 68 C80 69 98 72 114 77" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Headlights -->
+  <path d="M84 79 L105 83 L103 89 L86 85 Z" fill="#0f172a"/>
+  <path d="M150 82 L159 80 L158 86 L151 87 Z" fill="#0f172a"/>
+
+  <!-- Front Bumper Grille & Lip -->
+  <path d="M116 83 L145 83 L148 91 L113 91 Z" fill="#0f172a"/>
+  <path d="M95 99 L157 98" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Wheel Arches -->
+  <path d="M20 89 C20 79 29 79 30 90" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M61 93 C61 80 75 80 76 94" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
